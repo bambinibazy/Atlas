@@ -1,0 +1,174 @@
+{
+ "financials_updated": "2026-12-19T08:39:53Z",
+ "updated": "2026-12-19T08:39:53Z",
+ "site_name": "星图智策",
+ "site_name_en": "Atlas",
+ "tagline": "企业管理与财务决策的资讯、工具、方法和上市公司财报分析",
+ "summary": {
+  "companies": 54,
+  "kb_articles": 40,
+  "news_total": 1500
+ },
+ "sources_status": {
+  "fin-a": {
+   "ok": true,
+   "count": 26,
+   "name": "A 股财报（东方财富）",
+   "at": "2026-12-19T08:39:53Z"
+  },
+  "fin-hk": {
+   "ok": true,
+   "count": 8,
+   "name": "港股财报（东方财富）",
+   "at": "2026-12-19T08:39:53Z"
+  },
+  "fin-us": {
+   "ok": true,
+   "count": 20,
+   "name": "美股财报（SEC XBRL）",
+   "at": "2026-12-19T08:39:53Z",
+   "partial": "1 家失败；埃克森美孚: XOM 没有年度数据"
+  },
+  "mitsmr": {
+   "ok": true,
+   "count": 7,
+   "name": "MIT Sloan Management Review",
+   "at": "2026-12-19T08:37:27Z"
+  },
+  "wharton": {
+   "ok": true,
+   "count": 10,
+   "name": "Knowledge at Wharton",
+   "at": "2026-12-19T08:37:28Z"
+  },
+  "mckinsey": {
+   "ok": true,
+   "count": 50,
+   "name": "McKinsey Insights",
+   "at": "2026-12-19T08:37:29Z"
+  },
+  "hbr": {
+   "ok": true,
+   "count": 53,
+   "name": "Harvard Business Review",
+   "at": "2026-12-19T08:37:29Z"
+  },
+  "corpgov": {
+   "ok": true,
+   "count": 20,
+   "name": "Harvard Law School Forum on Corporate Governance",
+   "at": "2026-12-19T08:37:30Z"
+  },
+  "cfodive": {
+   "ok": true,
+   "count": 10,
+   "name": "CFO Dive",
+   "at": "2026-12-19T08:37:30Z"
+  },
+  "accountingtoday": {
+   "ok": false,
+   "count": 0,
+   "name": "Accounting Today",
+   "error": "404 Client Error: Not Found for url: https://www.accountingtoday.com/at-think.rss",
+   "at": "2026-12-19T08:37:32Z"
+  },
+  "sec-press": {
+   "ok": true,
+   "count": 25,
+   "name": "SEC",
+   "at": "2026-12-19T08:37:32Z"
+  },
+  "36kr": {
+   "ok": true,
+   "count": 0,
+   "name": "36氪",
+   "at": "2026-12-19T08:37:33Z"
+  },
+  "pwc-cn-gn": {
+   "ok": true,
+   "count": 12,
+   "name": "普华永道中国 · 洞察",
+   "at": "2026-12-19T08:37:33Z"
+  },
+  "techreview": {
+   "ok": true,
+   "count": 10,
+   "name": "MIT 科技评论",
+   "at": "2026-12-19T08:37:34Z"
+  },
+  "sspai": {
+   "ok": true,
+   "count": 2,
+   "name": "少数派 · 效率工具",
+   "at": "2026-12-19T08:37:35Z"
+  },
+  "thepaper": {
+   "ok": true,
+   "count": 7,
+   "name": "澎湃新闻",
+   "at": "2026-12-19T08:37:36Z"
+  },
+  "gov-bmwj": {
+   "ok": true,
+   "count": 10,
+   "name": "国务院 · 部门文件",
+   "at": "2026-12-19T08:37:38Z"
+  },
+  "chinatax": {
+   "ok": true,
+   "count": 10,
+   "name": "国家税务总局",
+   "at": "2026-12-19T08:37:45Z"
+  },
+  "csrc-news": {
+   "ok": true,
+   "count": 18,
+   "name": "中国证监会",
+   "at": "2026-12-19T08:37:49Z"
+  },
+  "csrc-rules": {
+   "ok": false,
+   "count": 0,
+   "name": "证监会规章",
+   "error": "RSSHub 失败：localhost:1200 HTTPConnectionPool(host='localhost', port=1200): Max retries；rsshub.app HTTP 403",
+   "at": "2026-12-19T08:37:54Z"
+  },
+  "mof-kjs": {
+   "ok": true,
+   "count": 2,
+   "name": "财政部会计司",
+   "at": "2026-12-19T08:37:58Z"
+  },
+  "mof-news": {
+   "ok": true,
+   "count": 25,
+   "name": "财政部 · 财政新闻",
+   "at": "2026-12-19T08:38:00Z"
+  },
+  "sasac": {
+   "ok": true,
+   "count": 15,
+   "name": "国务院国资委",
+   "at": "2026-12-19T08:38:02Z"
+  },
+  "kpmg-cn": {
+   "ok": true,
+   "count": 2,
+   "name": "毕马威中国 · 洞察",
+   "at": "2026-12-19T08:38:02Z"
+  },
+  "deloitte-cn": {
+   "ok": true,
+   "count": 15,
+   "name": "德勤中国 · 洞察",
+   "at": "2026-12-19T08:38:03Z"
+  },
+  "ey-cn": {
+   "ok": true,
+   "count": 8,
+   "name": "安永中国 · 洞察",
+   "at": "2026-12-19T08:38:04Z"
+  }
+ },
+ "news_updated": "2026-12-19T08:38:04Z"
+}
